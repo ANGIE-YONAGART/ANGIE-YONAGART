@@ -13,7 +13,8 @@ About me: Artist, cosplayer ...
 
 <img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/7311414a-f71e-4cbb-965a-8c7fa9a34796" />
 <img width="300" height="300" alt="b0ed4432-aa23-4cea-872e-1f8512363ed0" src="https://github.com/user-attachments/assets/60789e9a-ffdb-4b9c-9937-116608ab5a64" />
-<img width="450" height="300" alt="angie" src="YOUR-ANGIE-GIF-LINK" /> <img width="450" alt="banner" src="YOUR-NEW-BANNER-LINK" />
+<img width="550" height="300" alt="e2c1f76de9412d20d5a81a3ee70d0ab7" src="https://github.com/user-attachments/assets/d625c77d-3348-4eb2-b49b-a1073f94caad" />
+
 
 
 
