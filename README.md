@@ -12,7 +12,7 @@ On ponytown, C + H FREELY !!! expect if i have "dniuf" ( WICH IS RARE ) but pls,
 About me: Artist, cosplayer ...
 
 <img width="1250" height="1100" alt="image" src="https://github.com/user-attachments/assets/7311414a-f71e-4cbb-965a-8c7fa9a34796" />
-<img width="112" height="112" alt="b0ed4432-aa23-4cea-872e-1f8512363ed0" src="https://github.com/user-attachments/assets/60789e9a-ffdb-4b9c-9937-116608ab5a64" />
+<img width="200" height="200" alt="b0ed4432-aa23-4cea-872e-1f8512363ed0" src="https://github.com/user-attachments/assets/60789e9a-ffdb-4b9c-9937-116608ab5a64" />
 
 
 
