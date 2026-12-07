@@ -8,3 +8,5 @@ Ultimate Traffic Lights fan (Angie 💛 | Tenko 💚 | Himiko ❤️)
 On ponytown, C + H FREELY !!! expect if i have "dniuf" ( WICH IS RARE ) but pls, if u see me and want to C + H, then freely do so!
 
 About me: Artist, cosplayer ...
+
+<img width="1250" height="1100" alt="image" src="https://github.com/user-attachments/assets/7311414a-f71e-4cbb-965a-8c7fa9a34796" />
